@@ -772,7 +772,7 @@
             .map((a) => (a.startsWith(DATA.name) ? `<strong>${a}</strong>` : a))
             .join(", ");
           const noteStr = p.note ? ` (${p.note})` : "";
-          return `<li>${authStr}, <em>${p.title}</em>, ${p.venueShort}${noteStr}.</li>`;
+          return `<li>${authStr}, <em>${p.title}</em>, <span style="white-space: nowrap;">${p.venueShort}</span>${noteStr}.</li>`;
         })
         .join("");
     }
