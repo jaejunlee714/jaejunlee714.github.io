@@ -318,6 +318,6 @@ window.SITE_DATA = {
   peerReview: [
     { category: "Conferences", venues: "NeurIPS, ICML, ICLR, KDD, WWW, AAAI, ACL ARR" },
     { category: "Journals", venues: "ACM TKDD, TMLR" },
-    { category: "Recognition", venues: "ICML 2026 Gold Reviewer<br>NeurIPS 2026 Top Reviewer" }
+    { category: "Recognition", venues: "ICML '26 Gold Reviewer<br>NeurIPS '26 Top Reviewer" }
   ]
 };
