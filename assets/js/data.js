@@ -316,8 +316,8 @@ window.SITE_DATA = {
   ],
 
   peerReview: [
-    { category: "Conferences", venues: "NeurIPS, ICML, KDD, AAAI" },
-    { category: "Journals", venues: "TKDD, TMLR" },
-    { category: "Others", venues: "ACL ARR" }
+    { category: "Conferences", venues: "NeurIPS, ICML, ICLR, KDD, WWW, AAAI, ACL ARR" },
+    { category: "Journals", venues: "ACM TKDD, TMLR" },
+    { category: "Recognition", venues: "ICML 2026 Gold Reviewer<br>NeurIPS 2026 Top Reviewer" }
   ]
 };
