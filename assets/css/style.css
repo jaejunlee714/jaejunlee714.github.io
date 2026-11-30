@@ -499,6 +499,11 @@ main {
   border-radius: var(--radius-md);
 }
 
+.pub-toolbar,
+#pub-result-count {
+  display: none;
+}
+
 .filter-group {
   display: flex;
   flex-wrap: wrap;
@@ -1104,5 +1109,41 @@ main {
   .nav-link {
     padding: 6px 8px;
     font-size: 0.88rem;
+  }
+}
+@media (min-width: 1280px) {
+  :root {
+    --max-width: 1160px; /* 960px → 1160px (더 넓게 원하면 1240px) */
+  }
+
+  html {
+    font-size: 17.5px;   /* 기본 16px → 17.5px (모든 rem 텍스트 일괄 확대) */
+  }
+
+  body {
+    font-size: 1rem;
+  }
+
+  .nav-inner {
+    height: 74px;
+  }
+
+  .hero-overlay {
+    padding-top: 88px;
+    padding-bottom: 76px;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 56px;
+  }
+
+  .profile-frame {
+    width: 230px;        /* 세로 타원 비율 유지하며 확대 */
+    height: 290px;
+  }
+
+  .content-section {
+    padding: 64px 0;
   }
 }
