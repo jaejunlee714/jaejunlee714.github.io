@@ -745,6 +745,25 @@
       }
     }
 
+    const expEl = document.getElementById("cv-experience");
+    if (expEl && DATA.experience) {
+      expEl.innerHTML = DATA.experience
+        .map(
+          (e) => `
+          <div class="cv-timeline-item">
+            <div class="cv-period">${e.period}</div>
+            <div>
+              <div class="cv-item-title">
+                <a href="${e.roleUrl}" target="_blank" rel="noopener noreferrer">${e.role}</a>
+              </div>
+              <p class="cv-item-desc">${e.lines.join("<br>")}</p>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
     const eduEl = document.getElementById("cv-education");
     if (eduEl) {
       eduEl.innerHTML = DATA.education

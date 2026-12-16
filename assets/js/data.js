@@ -9,7 +9,7 @@ window.SITE_DATA = {
   siteTitle: "Jaejun's Personal Website",
   name: "Jaejun Lee",
   koreanName: "이재준",
-  eyebrow: "Ph.D. Student · School of Computing, KAIST",
+  eyebrow: "Ph.D. Candidate · School of Computing, KAIST",
   affiliationShort: "School of Computing, KAIST",
   affiliationFull: "Big Data Intelligence Lab, KAIST",
   email: "jjlee98@kaist.ac.kr",
@@ -20,13 +20,57 @@ window.SITE_DATA = {
     github: "https://github.com/jaejunlee714"
   },
   bioParagraphs: [
-    'Hi, I\'m Jaejun Lee, a PhD Student of <a href="https://cs.kaist.ac.kr/" target="_blank" rel="noopener noreferrer">School of Computing at KAIST</a>. I\'m a member of the <a href="https://bdi-lab.kaist.ac.kr" target="_blank" rel="noopener noreferrer">Big Data Intelligence lab</a> led by <a href="https://bdi-lab.kaist.ac.kr" target="_blank" rel="noopener noreferrer">Professor Joyce Jiyoung Whang</a>.',
+    'Hi, I\'m Jaejun Lee, a Ph.D. candidate in the <a href="https://cs.kaist.ac.kr/" target="_blank" rel="noopener noreferrer">School of Computing at KAIST</a>, where I am a member of the <a href="https://bdi-lab.kaist.ac.kr" target="_blank" rel="noopener noreferrer">Big Data Intelligence Lab</a> led by <a href="https://bdi-lab.kaist.ac.kr" target="_blank" rel="noopener noreferrer">Professor Joyce Jiyoung Whang</a>. I am currently fulfilling my mandatory military service under South Korea\'s Expert Research Personnel program. After receiving my Ph.D. in February 2027, I will continue at KAIST as a Postdoctoral Researcher for one year to complete my service.',
     'My research interests lie in graph machine learning, graph neural networks, and representation learning on knowledge graphs. I believe that the potential of graph-structured data extends well beyond its current use, and I am dedicated to exploring novel applications across a broader range of domains.'
   ],
   graphKeywords: [
   ],
 
   publications: [
+    {
+      id: "MUZE",
+      shortKey: "MUZE",
+      title: "Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models",
+      authors: ["Jaejun Lee", "Joyce Jiyoung Whang*"],
+      venueShort: "arXiv 2026",
+      venueGroup: "arXiv",
+      venueFull: "arXiv preprint arXiv:2612.22051",
+      year: 2026,
+      selected: false,
+      preview: "assets/img/publication_preview/MUZE.png",
+      links: {
+        pdf: "https://arxiv.org/pdf/2612.22051",
+        arxiv: "https://arxiv.org/abs/2612.22051"
+      },
+      bibtex: `@article{muze,
+  author  = {Jaejun Lee and Joyce Jiyoung Whang},
+  title   = {Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models},
+  journal = {arXiv preprint arXiv:2612.22051},
+  year    = {2026}
+}`
+    },
+    {
+      id: "vasil",
+      shortKey: "VASIL",
+      title: "Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs",
+      authors: ["Seheon Kim", "Jaejun Lee", "Joyce Jiyoung Whang*"],
+      venueShort: "arXiv 2026",
+      venueGroup: "arXiv",
+      venueFull: "arXiv preprint arXiv:2612.22311",
+      year: 2026,
+      selected: false,
+      preview: "assets/img/publication_preview/VASIL.png",
+      links: {
+        pdf: "https://arxiv.org/pdf/2612.22311",
+        arxiv: "https://arxiv.org/abs/2612.22311"
+      },
+      bibtex: `@article{vasil,
+  author  = {Seheon Kim and Jaejun Lee and Joyce Jiyoung Whang},
+  title   = {Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs},
+  journal = {arXiv preprint arXiv:2612.22311},
+  year    = {2026}
+}`
+    },
     {
       id: "mavn",
       shortKey: "MAVN",
@@ -270,12 +314,26 @@ window.SITE_DATA = {
     }
   ],
 
+  experience: [
+    {
+      role: "Postdoctoral Researcher (Advisor: Joyce Jiyoung Whang)",
+      roleUrl: "https://bdi-lab.kaist.ac.kr",
+      period: "2027.03 – 2028.02 (Incoming)",
+      lines: [
+        '<a href="https://bdi-lab.kaist.ac.kr" target="_blank" rel="noopener noreferrer">Big Data Intelligence Lab</a>, <a href="https://cs.kaist.ac.kr" target="_blank" rel="noopener noreferrer">School of Computing</a>',
+        '<a href="https://kaist.ac.kr" target="_blank" rel="noopener noreferrer">Korea Advanced Institute of Science and Technology (KAIST)</a>',
+        '<em>Completing mandatory military service under South Korea\'s Expert Research Personnel program</em>'
+      ]
+    }
+  ],
+
   education: [
     {
       degree: "Ph.D. (Advisor: Joyce Jiyoung Whang)",
       degreeUrl: "https://bdi-lab.kaist.ac.kr",
-      period: "2023.02 – present",
+      period: "2023.02 – 2027.02",
       lines: [
+        'Dissertation: <em>Learning and Reasoning on Knowledge Graphs: Representation, Generation, and Generalization</em>',
         '<a href="https://cs.kaist.ac.kr" target="_blank" rel="noopener noreferrer">School of Computing</a>',
         '<a href="https://kaist.ac.kr" target="_blank" rel="noopener noreferrer">Korea Advanced Institute of Science and Technology (KAIST)</a>'
       ]
