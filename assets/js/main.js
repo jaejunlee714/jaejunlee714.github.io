@@ -681,7 +681,7 @@
 
     function drawList() {
       const q = query.trim().toLowerCase();
-      const filtered = DATA.publications.filter((p) => {
+      const filtered = peerReviewedPubs.filter((p) => {
         if (onlySelected && !p.selected) return false;
         if (activeVenue !== "ALL" && p.venueGroup !== activeVenue) return false;
         if (!q) return true;
@@ -689,7 +689,7 @@
         return hay.includes(q);
       });
 
-      countEl.textContent = `${filtered.length} of ${DATA.publications.length} publications`;
+      countEl.textContent = `${filtered.length} of ${peerReviewedPubs.length} publications`;
       if (filtered.length === 0) {
         listEl.innerHTML = `<div class="empty-state">No publications match your filter.</div>`;
         return;
