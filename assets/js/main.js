@@ -627,6 +627,10 @@
     let onlySelected = false;
     let query = "";
 
+    const peerReviewedPubs = DATA.publications.filter(
+      (p) => !p.preprint && p.venueGroup !== "arXiv"
+    );
+
     const scholarLink = document.getElementById("pub-scholar-link");
     if (scholarLink) scholarLink.href = DATA.social.scholar;
 
@@ -637,7 +641,7 @@
 
     // Automatically extract unique venueGroup list sorted by publication count (desc)
     const venueCounts = new Map();
-    DATA.publications.forEach((p) => {
+    peerReviewedPubs.forEach((p) => {
       if (!p.venueGroup) return;
       venueCounts.set(p.venueGroup, (venueCounts.get(p.venueGroup) || 0) + 1);
     });
