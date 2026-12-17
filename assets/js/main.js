@@ -660,7 +660,7 @@
               `<button type="button" class="filter-pill ${activeVenue === v && !onlySelected ? "active" : ""}" data-venue="${v}">${v === "ALL" ? "All" : v}</button>`
           )
           .join("") +
-        `<button type="button" class="filter-pill ${onlySelected ? "active" : ""}" id="selected-only-btn">Selected (${DATA.publications.filter((p) => p.selected).length})</button>`;
+        `<button type="button" class="filter-pill ${onlySelected ? "active" : ""}" id="selected-only-btn">Selected (${DATA.peerReviewedPubs.filter((p) => p.selected).length})</button>`;
 
       venueGroupEl.querySelectorAll("[data-venue]").forEach((btn) => {
         btn.addEventListener("click", () => {
